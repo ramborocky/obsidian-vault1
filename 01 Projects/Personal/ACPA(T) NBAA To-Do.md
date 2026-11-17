@@ -28,6 +28,7 @@ source: nbaa.go.tz
 
 ## Progress
 - **2026-08-10 — MEMS profile updated, a certificate uploaded to the professional section.** First movement on this file since 22 July. Day 2 is done; Day 6 is part-done.
+- **2026-10-28: employer certification uploaded to MEMS; a mentor added in the mentor section.** Day 6 now only needs the passport photos. Still open: is the mentor the same thing as one of the two referees in Day 5, or a separate requirement? And has the mentor confirmed on their side?
 
 ## One-Task-A-Day To-Do
 | Day | Task                                                                                                                                       | Status |
@@ -37,7 +38,7 @@ source: nbaa.go.tz
 | 3   | Download the logbook template(s) and the ACPA application form                                                                             | ⬜      |
 | 4   | Fill in / update your practical-experience logbook(s) for whatever years are outstanding                                                   | ⬜      |
 | 5   | Identify and contact two ACPA/FCPA-registered accountants to act as referees                                                               | ⬜      |
-| 6   | Gather documents: Board certificates copy, employer details, 2 passport photos — **certificate uploaded 10 Aug; photos and employer details outstanding** | 🔄      |
+| 6   | Gather documents: Board certificates copy, employer details, 2 passport photos — **certificate uploaded 10 Aug; employer certification uploaded 28 Oct; photos outstanding** | 🔄      |
 | 7   | Pay the application fee and submit the full application via MEMS                                                                           | ⬜      |
 
 ### Day 1, while you are still logged in — three fields to read off the profile

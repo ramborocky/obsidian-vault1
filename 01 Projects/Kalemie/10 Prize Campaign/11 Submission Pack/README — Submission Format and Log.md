@@ -14,7 +14,7 @@ status: active
 
 | File | Built to | Words | Scene breaks |
 | --- | --- | --: | --: |
-| `Chantal.docx` | **Commonwealth spec** — Arial 12pt | 3,896 | none — continuous |
+| `Shantal Kardashan.docx` (rebuilt 2026-10-29 from [[2026-09-09 — Chantal (Draft 5, Four Ships Restored)\|Draft 5]], title from its `title_on_manuscript`) | **Commonwealth spec** — Arial 12pt | 4,155 | none — continuous |
 | `The Beat of My Hurt.docx` | Standard manuscript — Times New Roman | ~3,480 | 12, marked `#` |
 
 ### ⚠️ Two steps you must do yourself before entering

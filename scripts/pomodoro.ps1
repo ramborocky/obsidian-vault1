@@ -3,9 +3,13 @@
     Offline pomodoro timer with desktop notifications and sound.
 
 .DESCRIPTION
-    Runs work/break cycles entirely on this machine. No network, no install,
-    no account. Pops a Windows notification and beeps at every transition,
-    and can append each completed work block to a markdown log.
+    Runs work/break cycles on this machine. No install, no account. Pops a
+    Windows notification and beeps at every transition, and can append each
+    completed work block to a markdown log.
+
+    At every break and at the end of the session it also sends a "walk and
+    drink water" reminder to Telegram plus a popup, through
+    ~\Documents\Jarvis\remind.ps1, if that script exists. -NoPhone turns this off.
 
 .EXAMPLE
     .\pomodoro.ps1
@@ -58,6 +62,9 @@ param(
     [ValidateSet("none", "write", "study")]
     [string]$Score = "none",
 
+    # Skip the Telegram + popup break reminders (desktop balloon and beep still run).
+    [switch]$NoPhone,
+
     # Where the daily notes live, and the template used to start a missing one.
     [string]$DailyDir = (Join-Path $PSScriptRoot "..\01 Projects\Personal\Daily"),
     [string]$DailyTemplate = (Join-Path $PSScriptRoot "..\Templates2\Daily Note.md"),
@@ -90,6 +97,20 @@ function Show-Alert {
 
     # Beep as well, so it lands even if notifications are silenced.
     foreach ($tone in 880, 1175, 1319) { [console]::Beep($tone, 180) }
+}
+
+function Send-Reminder {
+    param([Parameter(Mandatory)][string]$Text)
+
+    # Telegram + popup via the J.A.R.V.I.S. reminder script. Runs in its own
+    # hidden process so a slow network never holds up the timer.
+    if ($NoPhone) { return }
+    $remind = Join-Path $HOME "Documents\Jarvis\remind.ps1"
+    if (-not (Test-Path $remind)) { return }
+    $safe = $Text.Replace('"', "'")
+    Start-Process powershell.exe -WindowStyle Hidden -ArgumentList @(
+        "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "`"$remind`"", "-Text", "`"$safe`""
+    )
 }
 
 function Start-Countdown {
@@ -171,6 +192,7 @@ try {
 
     for ($round = 1; $round -le $Rounds; $round++) {
         Show-Alert -Title "Round $round of $Rounds - start" -Message "$Task. $Work minutes."
+        if ($round -gt 1) { Send-Reminder "Break over. Round $round of $Rounds starts now: $Task, $Work minutes." }
         $script:WorkStarted = Get-Date
         Start-Countdown -Minutes $Work -Label "Round $round/$Rounds"
         $script:WorkStarted = $null
@@ -179,16 +201,19 @@ try {
 
         if ($round -lt $Rounds) {
             Show-Alert -Title "Break - $Break min" -Message "Round $round done. Stand up."
+            Send-Reminder "Break, $Break minutes. Round $round of $Rounds done. Stand up, walk around and drink a glass of water."
             Start-Countdown -Minutes $Break -Label "Break"
         }
     }
 
     if ($LongBreak -gt 0) {
         Show-Alert -Title "Long break - $LongBreak min" -Message "All $Rounds rounds done. $Task."
+        Send-Reminder "Long break, $LongBreak minutes. All $Rounds rounds of $Task done. Go for a proper walk and drink water."
         Start-Countdown -Minutes $LongBreak -Label "Long break"
     }
 
     Show-Alert -Title "Session complete" -Message "$Rounds rounds of $Task finished."
+    if ($LongBreak -eq 0) { Send-Reminder "Timer done: $Task, $($Work * $Rounds) minutes. Stand up, walk for 5 minutes and drink a glass of water." }
     Write-Host ""
     Write-Host "  Session complete." -ForegroundColor Green
     if ($Log) { Write-Host "  Logged to $LogPath" -ForegroundColor DarkGray }
