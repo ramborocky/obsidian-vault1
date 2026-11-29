@@ -1,0 +1,4 @@
+.maf-command h1 {color:#a78bfa;font-size:2em;border-bottom:3px solid #8b5cf6;padding-bottom:12px;}
+.maf-command h2 {color:var(--text-accent);border-left:5px solid #14b8a6;padding-left:12px;}
+.maf-command h3 {background:var(--background-secondary);padding:10px;border-radius:8px;}
+.maf-command table {width:100%;} .maf-command th {background:var(--background-secondary);color:var(--text-accent);} .maf-command .task-list-item {padding:5px;}
