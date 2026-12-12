@@ -2,10 +2,18 @@
 cssclasses: [maf-command]
 ---
 # 🎓 MAF | EXAM COMMAND CENTRE
-> [!important] Mission: 30 November – 4 December 2026
-> One exam per day. Practise first, read second. All times EAT.
+> [!success] ✅ Tests done: 30 November – 4 December 2026
+> All five papers sat (reported 12 December 2026). This page is now a record, not a plan.
+> **Results: pending.** Fill in the table below when marks are released. Next work lives in [[MAF & Life Dashboard]].
 
-> [!success] Calendar synced: five all-day exam placeholders and ten timed revision events. Actual exam start times remain unconfirmed.
+## 🏁 Results
+| Subject | Mark | Pass? | Note |
+|---|---|---|---|
+| 🟣 Research Methodology | | | |
+| 🟠 Financial Management | | | |
+| 🟢 Financial Reporting | | | |
+| 🔴 Performance Management | | | |
+| 🔵 Quantitative Analysis | | | |
 
 ## 🚦 Exam runway
 | Date | Subject | Revision | Practice |

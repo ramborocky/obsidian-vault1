@@ -2,6 +2,7 @@
 tags: [personal, profile, memory, context, pinned, operating-manual]
 aliases: [Profile, The Memory, Who I Am]
 date: 2026-08-31
+updated: 2026-12-12
 status: living — update when a fact changes, not on a schedule
 purpose: the context Claude should load before answering anything personal
 author: Claude, from the vault's own files — corrections belong to the user
@@ -22,6 +23,7 @@ author: Claude, from the vault's own files — corrections belong to the user
 **Two working identities, and the whole tension lives here:**
 1. **Fiction writer.** *Chantal* (3,896 words, first person, Djamela narrating) aimed at the Commonwealth Short Story Prize. Story #1 of a planned cycle set in Mihogoni, by the lake. A published Kindle title, *Voices of Azania*, already exists and qualified him for Miles Morland.
 2. **Accountant in the making.** NBAA/ACPA track. This is the one with an income attached and it has been the quieter of the two.
+   - **MAF at IAA** (evening classes, weekdays 17:00–19:00). November tests: five papers sat 30 Nov – 4 Dec 2026 (reported 12 Dec). **Results UNKNOWN until released.** Semester end provisionally March 2027; next milestones in [[MAF & Life Dashboard]].
 
 **Dependents:** children in school, Rahma at boarding. School fees are a hard-deadline expense; they were paid 23 July 2026.
 

@@ -12,10 +12,10 @@ tags:
 
 [[Home|Vault home]] · [[Msc. Finance and Economic/MAF_Test_Sprint_30_Nov_2026|November test sprint]] · [[Msc. Finance and Economic/MSc_Study_Plan|Semester roadmap]] · [[Msc. Finance and Economic/career_roadmap_strategy|Research roadmap]] · [[01 Projects/Kalemie/10 Prize Campaign/00 Campaign HQ|Writing HQ]]
 
-> [!abstract] 🎓 Five MAF papers · Tests begin Monday 30 November
-> **20–29 November** · Prepare the topics listed for each subject below. Start with a short question in each subject and mark your weakest skill.
+> [!abstract] 🎓 Five MAF papers · ✅ Tests done (30 Nov – 4 Dec 2026)
+> **Results** · Pending. Record each mark in [[MAF Command Centre]] when released.
 >
-> **After the tests** · Follow the [[Msc. Finance and Economic/MSc_Study_Plan|five-subject semester roadmap]]. March 2027 is the provisional semester-end target. Add the actual paper order when the timetable arrives.
+> **Now** · Follow the [[Msc. Finance and Economic/MSc_Study_Plan|five-subject semester roadmap]]. March 2027 is the provisional semester-end target. The first semester milestone below is due 14 December.
 
 > [!tip] Three moves for this week
 > **Study** · Work one problem from memory before opening the notes.
@@ -58,15 +58,17 @@ The dated checkboxes below feed these views through Obsidian Tasks. Dates are pe
 > [!note] Semester assessment
 > **QT:** 50% coursework and 50% final exam. Coursework includes two compulsory tests. **RM:** 30% continuous assessment, 20% proposal development and defence, 50% final examination / dissertation defence. The [[Msc. Finance and Economic/MSc_Study_Plan|marks table]] records all five modules and the conflicting PM weights.
 
-> [!important] November checkpoints
-> - [ ] Record a baseline score and one weak skill for each subject 📅 2026-11-20
-> - [ ] Complete the correlation calculation and interpret the scatterplot 📅 2026-11-23
-> - [ ] Request paper dates, times and permitted aids. Record the timetable when issued 📅 2026-11-24
-> - [ ] Confirm the PM assessment split, FM WACC exam coverage and FR standards expected 📅 2026-11-27
-> - [ ] Mark one timed set in each of the five subjects 📅 2026-11-28
-> - [ ] Retry the weakest question for the first scheduled paper 📅 2026-11-29
+> [!done]- November checkpoints: closed 12 Dec 2026 (tests sat)
+> Marked cancelled, not ticked: the tests happened, but which of these steps were finished was never recorded.
+> - [-] Record a baseline score and one weak skill for each subject 📅 2026-11-20
+> - [-] Complete the correlation calculation and interpret the scatterplot 📅 2026-11-23
+> - [-] Request paper dates, times and permitted aids. Record the timetable when issued 📅 2026-11-24
+> - [-] Confirm the PM assessment split, FM WACC exam coverage and FR standards expected 📅 2026-11-27
+> - [-] Mark one timed set in each of the five subjects 📅 2026-11-28
+> - [-] Retry the weakest question for the first scheduled paper 📅 2026-11-29
 
 > [!example]- Semester milestones
+> - [ ] Record the five November test marks in [[MAF Command Centre]] once released
 > - [ ] Produce a QT forecast or distribution exercise, an RM question and literature matrix, plus one worked FM, FR and PM case 📅 2026-12-14
 > - [ ] Draft the RM proposal and rehearse a defence. Check the actual submission date and rubric 📅 2027-01-31
 > - [ ] Mark one practice assessment per subject, using the confirmed RM exam or defence format 📅 2027-02-28

@@ -1,9 +1,13 @@
 ---
 tags: [maf, tests, revision, november-2026]
-updated: 2026-11-20
+updated: 2026-12-12
+status: done
 tests-start: 2026-11-30
+tests-end: 2026-12-04
 ---
 # 🎯 MAF Test Revision Sprint
+> [!success] ✅ Done. Tests sat 30 Nov – 4 Dec 2026. Results go in [[MAF Command Centre]].
+
 > **Five subjects • preparation from 20–29 November 2026 • tests start 30 November**
 >
 > [[MSc_Study_Plan|Full semester roadmap]] · [[../MAF & Life Dashboard|Life dashboard]]

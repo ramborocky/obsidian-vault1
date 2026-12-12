@@ -1,5 +1,7 @@
 # 🎓 MAF Academic Revision Hub
 
+> [!success] ✅ Tests sat 30 Nov – 4 Dec 2026. This hub stays as revision material for the final exams.
+
 > [!important] Test preparation — 30 November 2026. Original practice questions, not official exam predictions.
 
 ```mermaid
