@@ -57,3 +57,11 @@
 # Other authors' stories held in full for study. Published works, copyright theirs.
 # Tracked on the user's explicit instruction 2026-07-31: these are published and
 # publicly readable (Granta / Commonwealth Foundation). Copyright remains the authors'.
+# Video files (class recordings etc.) stay out of the repo: GitHub rejects
+# files over 100 MB and this remote is public. Added 2026-12-17.
+*.mp4
+*.MP4
+*.mov
+*.mkv
+*.avi
+*.webm
