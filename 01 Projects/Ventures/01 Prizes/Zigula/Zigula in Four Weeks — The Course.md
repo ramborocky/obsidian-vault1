@@ -105,7 +105,7 @@ Slot it into the rotating slot on [[Home]] so it does not compete with the stand
 
 For a language with no textbook, you do not "study", you **collect**. The sheet is a fixed list of prompts you run with any speaker, so that every sitting produces comparable data:
 
-1. **Point and name** — 100 concrete objects, whatever is in the room and the yard
+1. **Point and name** — 100 concrete objects, whatever is in the room and the yard → [[Zigula — 100 Words Card]]
 2. **The kinship grid** — every relation, both sides of the family
 3. **The verb frame** — one verb, run through: I do it, you do it, he does it, we did it, they will do it, I do not do it
 4. **The count frame** — one thing, two things, many things, across every noun class
