@@ -140,6 +140,7 @@ Every Chair of Judges 2021–2026, verbatim, checked against the Commonwealth Fo
 | 5 | [[mihogoni-2]] | The *Dite* object-chorus: four rusted ships, no body, no agency | The naive-narrator engine run for a whole story instead of once. **Cosmic indifference delivered by a commodity price** |
 | 6 | [[mihogoni-3f]] | Chantal's material in **close third**, one ship carrying the ascendancy | The four-flag epigraph chain and the **after-deck clause**. Cost: the narrator |
 | 7 | [[mihogoni-3g]] | **Controlled test** — 3f with the person flipped and nothing else changed | **Five of seven devices were free of person; two were being subsidised by it.** → [[19 The Third-Person Test — What Close Third Bought and Cost]] |
+| 8 | [[mihogoni-3h]] | **Repair pass**: 3g's two breaks fixed, the AI-tells checklist run, cut to Bristol's 4,000 | The back room dramatised; the father's lesson arrives second-hand through Patrice. 3,959 words. **Not a controlled test** |
 
 ---
 
