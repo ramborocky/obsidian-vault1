@@ -56,6 +56,8 @@ Also still open: Riziki Mwandia's five points — see [[2026-09-08 — Chantal �
 
 Nobody tells you the exact day your body stops being only yours. Mine picked a Tuesday.
 
+I was behind the school gate counting on my fingers, the way you count coins when you already know they are not enough. Alicia was talking about somebody's hairdo and whether the girl had paid for it herself. Thirty-four days. I counted twice, and the first time I got thirty-three, and I wanted the smaller number to be the true one, so I counted again and it got bigger.
+
 That is not how counting is supposed to work.
 
 The bell went, and Djamela took my arm as she does and I let her, and we walked in past the notice board with last term's examination timetable still pinned to it, and I sat down at a desk with a wobble, so I put a small pebble where the wobble was, opened a book about a cow's digestive system . We did the digestive system of a cow for three weeks. There are four stomachs, and I can still name all four, and I haven't seen a cow all this time.
